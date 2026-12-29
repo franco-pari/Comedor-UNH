@@ -3,7 +3,7 @@
 Este es mi proyecto final del curso **Técnicas de Programación y Estructura de Datos** (2026-II), en Ingeniería de Sistemas de la Universidad Nacional de Huancavelica.
 
 **Autor:** Franco Royer Pari Sedano  
-**Docente:** Roly Cristobal
+**Docente:** Roly Alcides Cristobal Lara
 
 ## ¿De qué trata?
 En un comedor universitario hay que saber quién está esperando, a quién ya se atendió y evitar que alguien reciba dos veces la misma ración. Este programa de consola, hecho en Java, se encarga de eso y guarda la información en NeoDatis.
