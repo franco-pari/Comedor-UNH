@@ -36,10 +36,6 @@ En un comedor universitario hay que saber quién está esperando, a quién ya se
 Es una base de datos orientada a objetos: guarda los objetos tal cual, sin crear tablas ni escribir SQL.
 
 ## ¿Cómo lo ejecuto?
-Necesitas JDK 17 o superior. Desde la carpeta del proyecto, en macOS o Linux:
-
-    javac -cp "lib/*" -d out src/comedor/*.java test/Pruebas.java
-    java -cp "out:lib/*" comedor.Main
 
 En Eclipse basta con agregar el `.jar` al Build Path y ejecutar `Main.java`.
 
